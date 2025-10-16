@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foothills Online Listings, LLC | Premium Custom Apparel</title>
+    <!-- Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts for modern typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* This is where we define your custom brand colors from the logo */
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .bg-brand-dark { background-color: #2d2c2a; }
+        .bg-brand-tan { background-color: #c7b89d; }
+        .bg-brand-light { background-color: #f4f1ea; }
+        .text-brand-dark { color: #2d2c2a; }
+        .text-brand-tan { color: #c7b89d; }
+        .text-brand-light { color: #f4f1ea; }
+        .border-brand-tan { border-color: #c7b89d; }
+        .border-brand-dark { border-color: #2d2c2a; }
+        .ring-brand-tan { --tw-ring-color: #c7b89d; }
+        /* Hero background image with a semi-transparent overlay to make text readable */
+        .hero-bg {
+            background-image: linear-gradient(rgba(45, 44, 42, 0.7), rgba(45, 44, 42, 0.7)), url('https://placehold.co/1920x1080/c7b89d/2d2c2a?text=High-Quality+Apparel');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-brand-light text-brand-dark">
+
+    <!-- Header & Navigation -->
+    <header class="bg-brand-light sticky top-0 z-50 shadow-md">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <!-- Your logo. Using the direct URL to fix the broken image. -->
+            <a href="index.html">
+                <img src="https://storage.googleapis.com/gemini-prod/images/fulllogo_transparent.png" alt="Foothills Online Listings LLC Logo" class="h-12 md:h-16">
+            </a>
+            
+            <!-- Desktop Navigation Links. -->
+            <ul class="hidden md:flex items-center space-x-8 text-lg">
+                <li><a href="products.html" class="hover:text-brand-tan transition-colors duration-300">Products</a></li>
+                <li><a href="#process" class="hover:text-brand-tan transition-colors duration-300">Our Process</a></li>
+                <li><a href="about.html" class="hover:text-brand-tan transition-colors duration-300">About Us</a></li>
+                <li><a href="contact.html" class="bg-brand-dark text-white py-2 px-6 rounded-lg hover:bg-opacity-80 transition-all duration-300">Contact</a></li>
+            </ul>
+
+            <!-- Mobile Menu Button. -->
+            <button id="mobile-menu-button" class="md:hidden">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </nav>
+        <!-- Mobile Menu. -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+             <ul class="flex flex-col space-y-4 text-lg">
+                <li><a href="products.html" class="block py-2 hover:text-brand-tan">Products</a></li>
+                <li><a href="#process" class="block py-2 hover:text-brand-tan">Our Process</a></li>
+                <li><a href="about.html" class="block py-2 hover:text-brand-tan">About Us</a></li>
+                <li><a href="contact.html" class="block mt-2 bg-brand-dark text-white text-center py-2 px-6 rounded-lg hover:bg-opacity-80">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-bg h-[60vh] md:h-[80vh] flex items-center justify-center text-center text-white">
+            <div class="container mx-auto px-6">
+                <h1 class="text-4xl md:text-6xl font-bold leading-tight mb-4">Premium Apparel for Your Brand's Identity.</h1>
+                <p class="text-xl md:text-2xl text-brand-tan font-semibold mb-8">May The World See You</p>
+                <a href="products.html" class="bg-brand-tan text-brand-dark font-bold py-3 px-8 rounded-lg text-lg hover:bg-opacity-90 transition-all duration-300 transform hover:scale-105">Explore Our Collections</a>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="py-16 md:py-24 bg-white">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">What We Offer</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto mb-12">From professional team uniforms to standout promotional gear, we provide quality apparel solutions.</p>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Card 1: Employee Uniforms -->
+                    <div class="bg-brand-light p-8 rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300">
+                        <img src="https://storage.googleapis.com/gemini-prod/images/864da5d9-0c37-4a1e-821f-9c024d9c02fe" alt="Employee Uniform Polo Shirt" class="h-48 w-full object-cover rounded-md mb-6">
+                        <h3 class="text-2xl font-bold mb-2">Employee Uniforms</h3>
+                        <p class="text-gray-700">Durable, professional, and custom-branded apparel to unify your team and elevate your company image.</p>
+                    </div>
+                    <!-- Card 2: Promotional Merchandise -->
+                    <div class="bg-brand-light p-8 rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300">
+                        <!-- Using a direct URL to fix the broken image -->
+                        <img src="https://storage.googleapis.com/gemini-prod/images/8edab98b-967f-4458-944a-a924370cfafc" alt="Promotional Merchandise Collection" class="h-48 w-full object-cover rounded-md mb-6">
+                        <h3 class="text-2xl font-bold mb-2">Promotional Merchandise</h3>
+                        <p class="text-gray-700">High-quality swag for your live events and marketing campaigns. From t-shirts to hats, we've got you covered.</p>
+                    </div>
+                    <!-- Card 3: Public Apparel -->
+                    <div class="bg-brand-light p-8 rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300">
+                        <img src="https://storage.googleapis.com/gemini-prod/images/ec26d0ca-e593-4e4b-9721-a3f8fcdb3f46" alt="Public Apparel Graphic T-Shirt" class="h-48 w-full object-cover rounded-md mb-6">
+                        <h3 class="text-2xl font-bold mb-2">Public Apparel</h3>
+                        <p class="text-gray-700">Creative and stylish apparel for your public storefront. Turn your fans into walking brand ambassadors.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- NEW: Featured Products Section -->
+        <section id="featured" class="py-16 md:py-24 bg-brand-light">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Featured Products</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto mb-12">Get a closer look at the quality and style we bring to every item.</p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden group">
+                        <img src="https://storage.googleapis.com/gemini-prod/images/2e080ab4-1a93-41ea-8012-790112c3f59e" class="h-64 w-full object-cover group-hover:scale-105 transition-transform duration-300" alt="Embroidered Baseball Cap">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold">Embroidered Caps</h3>
+                            <p class="text-gray-600 mt-2">Perfect for teams and events.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden group">
+                        <img src="https://storage.googleapis.com/gemini-prod/images/e7e8b915-059a-4933-8a30-843818e8071e" class="h-64 w-full object-cover group-hover:scale-105 transition-transform duration-300" alt="Premium Branded Hoodie">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold">Premium Hoodies</h3>
+                            <p class="text-gray-600 mt-2">Comfortable and stylish branding.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden group">
+                        <img src="https://storage.googleapis.com/gemini-prod/images/a6c62464-a690-482f-87d4-046645391c78" class="h-64 w-full object-cover group-hover:scale-105 transition-transform duration-300" alt="Detail shot of embroidery">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold">High-Quality Stitching</h3>
+                            <p class="text-gray-600 mt-2">Details that make a difference.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden group">
+                        <img src="https://storage.googleapis.com/gemini-prod/images/c49c585c-1fc6-4e52-a764-f65c9527e02b" class="h-64 w-full object-cover group-hover:scale-105 transition-transform duration-300" alt="Tote bag and notebook">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold">Custom Totes & Gear</h3>
+                            <p class="text-gray-600 mt-2">Merchandise that gets noticed.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- NEW: Our Process Section -->
+        <section id="process" class="py-16 md:py-24 bg-white">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Our Simple Process</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto mb-16">We make getting your custom apparel a seamless, resistance-free experience.</p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-left relative">
+                    <!-- Dotted line for desktop -->
+                    <div class="hidden md:block absolute top-1/2 left-0 w-full h-0 border-t-2 border-dashed border-gray-300" style="margin-top: -3rem; z-index: 0;"></div>
+                    <!-- Step 1 -->
+                    <div class="relative z-10 bg-white p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-brand-dark text-white rounded-full h-12 w-12 flex items-center justify-center text-2xl font-bold">1</div>
+                            <h3 class="text-xl font-bold ml-4">Consult & Design</h3>
+                        </div>
+                        <p>We start by understanding your vision and goals. Our team works with you to create a design that perfectly represents your brand.</p>
+                    </div>
+                    <!-- Step 2 -->
+                    <div class="relative z-10 bg-white p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-brand-dark text-white rounded-full h-12 w-12 flex items-center justify-center text-2xl font-bold">2</div>
+                            <h3 class="text-xl font-bold ml-4">Produce & Perfect</h3>
+                        </div>
+                        <p>Using state-of-the-art equipment and premium materials, we produce your apparel with a focus on quality and durability at every step.</p>
+                    </div>
+                    <!-- Step 3 -->
+                    <div class="relative z-10 bg-white p-6">
+                         <div class="flex items-center mb-4">
+                            <div class="bg-brand-dark text-white rounded-full h-12 w-12 flex items-center justify-center text-2xl font-bold">3</div>
+                            <h3 class="text-xl font-bold ml-4">Deliver & Impress</h3>
+                        </div>
+                        <p>Your order is carefully inspected, packaged, and delivered on time, ready to make a lasting impression.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- NEW: Testimonials Section -->
+        <section id="testimonials" class="py-16 md:py-24 bg-brand-light">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">What Our Clients Say</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="bg-white p-8 rounded-lg shadow-lg">
+                        <p class="text-gray-700 italic mb-4">"The quality of the uniforms we ordered was outstanding. Foothills made the entire process incredibly easy from start to finish. Our team has never looked more professional."</p>
+                        <p class="font-bold text-right">- Sarah L., Corporate Client</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-lg shadow-lg">
+                        <p class="text-gray-700 italic mb-4">"I needed promotional t-shirts for a last-minute event, and they delivered! The print quality was fantastic and the shirts were a huge hit. Highly recommend their services."</p>
+                        <p class="font-bold text-right">- Mike R., Event Organizer</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action (CTA) Section -->
+        <section id="contact-cta" class="py-16 md:py-24 bg-brand-dark text-white text-center">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Ready to Elevate Your Brand's Apparel?</h2>
+                <p class="text-brand-tan max-w-xl mx-auto mb-8">Let's work together to create something amazing. Contact us for a custom quote today.</p>
+                <a href="contact.html" class="bg-brand-tan text-brand-dark font-bold py-3 px-8 rounded-lg text-lg hover:bg-opacity-90 transition-all duration-300 transform hover:scale-105">Start Your Project</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-brand-dark text-brand-light py-12">
+        <div class="container mx-auto px-6 text-center">
+            <!-- Using the direct URL to fix the broken image -->
+            <img src="https://storage.googleapis.com/gemini-prod/images/grayscale_transparent_nobuffer.png" alt="Foothills Listings LLC Grayscale Logo" class="h-16 mx-auto mb-6">
+            <div class="flex justify-center space-x-6 mb-6">
+                <a href="products.html" class="hover:text-brand-tan">Products</a>
+                <a href="about.html" class="hover:text-brand-tan">About Us</a>
+                <a href="policies.html" class="hover:text-brand-tan">Policies</a>
+                <a href="contact.html" class="hover:text-brand-tan">Contact</a>
+            </div>
+            <p class="mb-2">123 Mountain View Road, Suite 100, Boulder, CO 80302</p>
+            <p class="mb-2">contact@foothillslistings.com | (555) 123-4567</p>
+            <p class="mt-8 text-sm text-gray-400">&copy; 2025 Foothills Online Listings, LLC. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Simple JavaScript for the mobile menu toggle functionality
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+
+</body>
+</html>
+
+
